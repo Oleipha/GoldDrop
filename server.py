@@ -114,8 +114,7 @@ async def open_case(req: CaseRequest):
         raise HTTPException(status_code=400, detail="Недостаточно монет")
 
     user["balance"]
-23:14
-
+    
 
 -= case["price"]
     drops = case["drops"]
